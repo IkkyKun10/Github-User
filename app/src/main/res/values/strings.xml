@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Github User</string>
+    <string name="followers">Followers</string>
+    <string name="following">Following</string>
+    <string name="id">ID: </string>
+    <string name="avatar">Avatar</string>
+    <string name="retry">Retry</string>
+    <string name="loading_user_detail">Loading user detail…</string>
+    <string name="repos">Repos</string>
+    <string name="gists">Gists</string>
+</resources>
